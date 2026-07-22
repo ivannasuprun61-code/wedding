@@ -1,0 +1,1318 @@
+/* ====================================
+   WEDDING INVITATION
+   STYLE.CSS
+   Part 1
+==================================== */
+
+/* ---------- RESET ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#faf7f2;
+
+    color:#444;
+
+    font-family:'Montserrat',sans-serif;
+
+    overflow-x:hidden;
+
+    line-height:1.7;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+.container{
+
+    width:min(1180px,92%);
+
+    margin:auto;
+
+}
+
+/* ---------- LOADER ---------- */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#faf7f2;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    transition:.7s;
+
+}
+
+#loader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+.heart{
+
+    color:#c8a96b;
+
+    font-size:70px;
+
+    animation:heartbeat 1.2s infinite;
+
+}
+
+@keyframes heartbeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+20%{
+
+transform:scale(1.15);
+
+}
+
+40%{
+
+transform:scale(1);
+
+}
+
+60%{
+
+transform:scale(1.15);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ---------- HERO ---------- */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    background-image:url(images/hero.jpg);
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:5;
+
+    color:white;
+
+}
+
+.small-text{
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    font-size:14px;
+
+}
+
+.hero h1{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:90px;
+
+    font-weight:500;
+
+    margin-top:20px;
+
+    margin-bottom:15px;
+
+}
+
+.hero h1 span{
+
+    color:#d9bc7c;
+
+}
+
+.date{
+
+    font-size:24px;
+
+    letter-spacing:3px;
+
+}
+
+.scroll-btn{
+
+    display:inline-block;
+
+    margin-top:50px;
+
+    padding:16px 42px;
+
+    border:1px solid white;
+
+    color:white;
+
+    transition:.4s;
+
+    letter-spacing:2px;
+
+}
+
+.scroll-btn:hover{
+
+    background:white;
+
+    color:#444;
+
+}
+
+/* ---------- SECTION ---------- */
+
+.section{
+
+    padding:120px 0;
+
+}
+
+.section h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:54px;
+
+    text-align:center;
+
+    color:#9b7d42;
+
+    margin-bottom:45px;
+
+}
+
+.section p{
+
+    font-size:18px;
+
+    max-width:800px;
+
+    margin:25px auto;
+
+    text-align:center;
+
+}
+
+/* ---------- TIMER ---------- */
+
+.timer{
+
+    background:white;
+
+}
+
+#countdown{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.box{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.box:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.box span{
+
+    display:block;
+
+    font-size:58px;
+
+    color:#b9975b;
+
+    font-weight:600;
+
+}
+
+.box small{
+
+    display:block;
+
+    margin-top:10px;
+
+    font-size:18px;
+
+    text-transform:uppercase;
+
+    letter-spacing:3px;
+
+}
+
+/* ---------- PROGRAM ---------- */
+
+.timeline{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.event{
+
+    display:flex;
+
+    gap:40px;
+
+    margin-bottom:70px;
+
+    align-items:flex-start;
+
+}
+
+.time{
+
+    width:140px;
+
+    font-size:34px;
+
+    font-weight:600;
+
+    color:#b9975b;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+.info{
+
+    flex:1;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.info h3{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+
+    color:#8d6d38;
+
+    font-family:'Cormorant Garamond',serif;
+
+}
+
+.info p{
+
+    margin:10px 0;
+
+    text-align:left;
+
+    font-size:17px;
+
+}
+/* ====================================
+   STYLE.CSS
+   Part 2
+==================================== */
+
+
+/* ---------- LOCATION ---------- */
+
+.location{
+
+    background:#fdfbf8;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+    margin-top:60px;
+
+}
+
+.card{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:#c7a86c;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px);
+
+}
+
+.card h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:34px;
+
+    color:#9b7d42;
+
+    margin-bottom:20px;
+
+}
+
+.card p{
+
+    margin:12px 0;
+
+    font-size:17px;
+
+}
+
+.card a{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:14px 32px;
+
+    border-radius:50px;
+
+    background:#c7a86c;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.card a:hover{
+
+    background:#a98749;
+
+}
+
+
+/* ---------- DRESS CODE ---------- */
+
+.dress{
+
+    background:#fff;
+
+}
+
+.palette{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    margin-top:50px;
+
+    flex-wrap:wrap;
+
+}
+
+.color{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    border:5px solid white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.color:hover{
+
+    transform:scale(1.15);
+
+}
+
+.c1{
+
+    background:#ffffff;
+
+}
+
+.c2{
+
+    background:#f6f0e8;
+
+}
+
+.c3{
+
+    background:#d9c6aa;
+
+}
+
+.c4{
+
+    background:#b8a38b;
+
+}
+
+.c5{
+
+    background:#8f806f;
+
+}
+
+
+/* ---------- KIDS ---------- */
+
+.kids{
+
+    background:linear-gradient(180deg,#faf7f2,#ffffff);
+
+}
+
+.kids p{
+
+    max-width:850px;
+
+}
+
+
+/* ---------- GIFTS ---------- */
+
+.gifts{
+
+    background:#fff;
+
+}
+
+.gifts p{
+
+    max-width:760px;
+
+}
+
+
+/* ---------- GALLERY ---------- */
+
+.gallery{
+
+    background:#f8f5ef;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:22px;
+
+    margin-top:55px;
+
+}
+
+.gallery-grid img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    transition:.45s;
+
+    cursor:pointer;
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer{
+
+    padding:110px 20px;
+
+    background:#26211d;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+footer h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:58px;
+
+    margin-bottom:25px;
+
+}
+
+footer h3{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:46px;
+
+    color:#d4b37a;
+
+    margin:20px 0;
+
+}
+
+footer p{
+
+    font-size:18px;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ---------- TOP BUTTON ---------- */
+
+#topBtn{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    width:58px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#c7a86c;
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    display:none;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+    transition:.3s;
+
+    z-index:999;
+
+}
+
+#topBtn:hover{
+
+    transform:translateY(-6px);
+
+    background:#a98749;
+
+}
+
+
+/* ---------- SCROLL ANIMATION ---------- */
+
+.section{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:1s;
+
+}
+
+.section.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+/* ---------- MEDIA 992 ---------- */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:68px;
+
+}
+
+.section{
+
+padding:90px 0;
+
+}
+
+.section h2{
+
+font-size:44px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+#countdown{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.event{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.time{
+
+width:auto;
+
+}
+
+}
+
+
+/* ---------- MEDIA 768 ---------- */
+
+@media(max-width:768px){
+
+.hero{
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:54px;
+
+}
+
+.date{
+
+font-size:18px;
+
+}
+
+.small-text{
+
+font-size:12px;
+
+letter-spacing:5px;
+
+}
+
+.section{
+
+padding:70px 0;
+
+}
+
+.section h2{
+
+font-size:38px;
+
+}
+
+.box{
+
+padding:30px 15px;
+
+}
+
+.box span{
+
+font-size:42px;
+
+}
+
+.gallery-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.palette{
+
+gap:18px;
+
+}
+
+.color{
+
+width:58px;
+
+height:58px;
+
+}
+
+footer h2{
+
+font-size:42px;
+
+}
+
+footer h3{
+
+font-size:36px;
+
+}
+
+}
+
+
+/* ---------- MEDIA 480 ---------- */
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.scroll-btn{
+
+padding:14px 28px;
+
+}
+
+.section p{
+
+font-size:16px;
+
+}
+
+.info{
+
+padding:25px;
+
+}
+
+.info h3{
+
+font-size:26px;
+
+}
+
+.card{
+
+padding:30px;
+
+}
+
+.card h3{
+
+font-size:28px;
+
+}
+
+#countdown{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =====================================
+   STYLE.CSS
+   FINAL PART
+======================================*/
+
+
+/* ---------- FLOATING HEARTS ---------- */
+
+.floating-heart{
+
+    position:fixed;
+
+    bottom:-40px;
+
+    color:rgba(199,168,108,.55);
+
+    pointer-events:none;
+
+    z-index:2;
+
+    animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+
+/* ---------- GOLD PARTICLES ---------- */
+
+.gold-dot{
+
+    position:fixed;
+
+    top:-20px;
+
+    width:6px;
+
+    height:6px;
+
+    border-radius:50%;
+
+    background:#d4b37a;
+
+    box-shadow:0 0 10px #e7c98f;
+
+    pointer-events:none;
+
+    z-index:1;
+
+    animation:goldFall linear forwards;
+
+}
+
+@keyframes goldFall{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+}
+
+
+/* ---------- SECTION EFFECT ---------- */
+
+.visible{
+
+    animation:fadeUp 1s ease forwards;
+
+}
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ---------- HERO TITLE ---------- */
+
+.hero h1{
+
+    animation:titleGlow 6s infinite alternate;
+
+}
+
+@keyframes titleGlow{
+
+0%{
+
+text-shadow:
+
+0 0 10px rgba(255,255,255,.15);
+
+}
+
+100%{
+
+text-shadow:
+
+0 0 25px rgba(215,188,124,.55),
+
+0 0 45px rgba(215,188,124,.35);
+
+}
+
+}
+
+
+/* ---------- BUTTON ---------- */
+
+.scroll-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.scroll-btn::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(255,255,255,.25);
+
+transform:skewX(-25deg);
+
+transition:.8s;
+
+}
+
+.scroll-btn:hover::before{
+
+left:140%;
+
+}
+
+
+/* ---------- CARD ---------- */
+
+.card{
+
+transition:
+
+transform .45s,
+
+box-shadow .45s;
+
+}
+
+.card:hover{
+
+box-shadow:
+
+0 30px 70px rgba(0,0,0,.12);
+
+}
+
+
+/* ---------- GALLERY ---------- */
+
+.gallery-grid img{
+
+filter:brightness(.96);
+
+}
+
+.gallery-grid img:hover{
+
+filter:brightness(1.05);
+
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer{
+
+opacity:0;
+
+transform:translateY(80px);
+
+transition:1.2s;
+
+}
+
+
+/* ---------- SCROLLBAR ---------- */
+
+::-webkit-scrollbar{
+
+width:12px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#f3eee7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#c7a86c;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#aa894d;
+
+}
+
+
+/* ---------- SELECTION ---------- */
+
+::selection{
+
+background:#d8bc83;
+
+color:white;
+
+}
+
+
+/* ---------- GLASS EFFECT ---------- */
+
+.box,
+.card,
+.info{
+
+backdrop-filter:blur(12px);
+
+}
+
+
+/* ---------- FINAL ANIMATION ---------- */
+
+body{
+
+animation:pageAppear 1.2s ease;
+
+}
+
+@keyframes pageAppear{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
